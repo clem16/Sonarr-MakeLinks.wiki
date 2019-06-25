@@ -9,7 +9,7 @@ _This module is not available on CPAN Yet. I am working on it._
 
 From the command line as a one liner.
 
-`perl -MSonarr::MakeLinks -e "Sonarr::MakeLinks::run_api_call('API_KEY', '127.0.0.1', '8989', '/tv/plex-links' );"`
+> perl -MSonarr::MakeLinks -e "Sonarr::MakeLinks::run_api_call('API_KEY', '127.0.0.1', '8989', '/tv/plex-links' );"
 
 Calling it from a Perl Script, supplying API_KEY IP PORT DIRECTORY
 
@@ -24,4 +24,4 @@ filename: run.pl
 
 > print "Complete.\n";
 
-`perl run.pl API_KEY IP PORT DIRECTORY`
+> perl run.pl API_KEY IP PORT DIRECTORY
