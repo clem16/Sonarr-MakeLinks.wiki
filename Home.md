@@ -15,13 +15,13 @@ Calling it from a Perl Script, supplying API_KEY IP PORT DIRECTORY
 
 filename: run.pl
 
-`use Sonarr::MakeLinks
+> use Sonarr::MakeLinks
 
-print "Running Make Links.\n";
+> print "Running Make Links.\n";
 
-my ($s_apikey, $s_ip, $s_port, $plex_ln_dir) = @ARGV;
-Sonarr::MakeLinks::run_api_call("$s_apikey", "$s_ip", "$s_port", "$plex_ln_dir");
+> my ($s_apikey, $s_ip, $s_port, $plex_ln_dir) = @ARGV;
+> Sonarr::MakeLinks::run_api_call("$s_apikey", "$s_ip", "$s_port", "$plex_ln_dir");
 
-print "Complete.\n";`
+> print "Complete.\n";
 
 `perl run.pl API_KEY IP PORT DIRECTORY`
